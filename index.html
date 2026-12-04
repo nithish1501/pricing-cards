@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="pricing">
+        <h1>Choose Your Plan</h1>
+        <p>Simple pricing for everyone</p>
+
+        <div class="toggle">
+            <button id="monthly" class="active">Monthly</button>
+            <button id="yearly">Yearly</button>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>Starter</h2>
+                <p>For beginners</p>
+                <h3 class="price" data-monthly="199" data-yearly="1990">
+                    ₹199 <span> / month</span>
+                </h3>
+                <ul>
+                    <li>5 Projects</li>
+                    <li>Basic Support</li>
+                    <li>10 GB Storage</li>
+                    <li>Basic Features</li>
+                    <li>Free Updates</li>
+                </ul>
+                <button class="choose">Get Started</button>
+            </div>
+
+            <div class="card popular">
+                <div class="badge">POPULAR</div>
+                <h2>Pro</h2>
+                <p>For professionals</p>
+                <h3 class="price" data-monthly="499" data-yearly="4990">
+                    ₹499 <span> / month</span>
+                </h3>
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>Priority Support</li>
+                    <li>100 GB Storage</li>
+                    <li>Advanced Features</li>
+                    <li>Free Updates</li>
+                </ul>
+                <button class="choose">Get Started</button>
+            </div>
+
+            <div class="card">
+                <h2>Team</h2>
+                <p>For growing teams</p>
+                <h3 class="price" data-monthly="999" data-yearly="9990">
+                    ₹999 <span> / month</span>
+                </h3>
+                <ul>
+                    <li>Team Projects</li>
+                    <li>24/7 Support</li>
+                    <li>500 GB Storage</li>
+                    <li>Premium Features</li>
+                    <li>Free Updates</li>
+                </ul>
+                <button class="choose">Get Started</button>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
